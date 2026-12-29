@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="Helvetica,Arial,sans-serif" role="img" aria-label="The phone lies on the table and its front camera looks at the ceiling">
+<rect width="860" height="330" rx="18" fill="#15191e"/><path d="M40 46H420M60 280H400" stroke="#5b6670" stroke-width="8" stroke-linecap="round"/><path d="M230 46v26" stroke="#5b6670" stroke-width="4"/><rect x="190" y="72" width="80" height="18" rx="9" fill="#ffd98a"/>
+<path d="M190 256L92 50H300z" fill="#7fa9e8" opacity=".2"/><rect x="176" y="256" width="120" height="15" rx="6" fill="#e6ebf0"/><circle cx="190" cy="256" r="6" fill="#7fa9e8"/>
+<path d="M316 263h58m-14-10l14 10-14 10M156 263H98m14-10l-14 10 14 10" fill="none" stroke="#7fa9e8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#e8eaed" font-size="19"><text x="470" y="80" font-weight="bold">Front camera, 60 fps</text><text x="470" y="160" font-weight="bold">Gyroscope, 250 Hz</text><text x="470" y="240" font-weight="bold">Accelerometer, 250 Hz</text></g>
+<g fill="#a9b2ba" font-size="16"><text x="470" y="105">measures how far the phone has moved, no drift</text><text x="470" y="185">removes tilting and turning</text><text x="470" y="265">bridges the camera delay, detects lifting</text></g></svg>

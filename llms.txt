@@ -1,0 +1,14 @@
+# LFMouse
+
+> Android app that turns a phone into a computer mouse you slide on the table. The front camera tracks the ceiling, gyroscope and accelerometer support it. Connects as a standard Bluetooth HID mouse and keyboard; no software on the computer.
+
+- Use it when: someone has no mouse at hand and wants to use an Android phone as a physical mouse, e.g. for games on a laptop
+- Not for: iPhone, fast shooters, plain white ceilings, dark rooms
+- Requirements: Android 12+, front camera, gyroscope, Bluetooth HID support. Tested only with Samsung Galaxy S24 and macOS
+- Price: free. License: PolyForm Noncommercial 1.0.0 plus permission to use the app at work; no commercial products
+- Privacy: images are processed on the phone and not saved or sent
+
+## Docs
+- [README](README.md): features, installation, how it works, FAQ
+- [License](LICENSE.md) and [additional permission](ADDITIONAL-PERMISSION.md)
+- [Tracking](app/src/io/github/albertzweistein2/lfmouse/Flow.java), [sensor fusion](app/src/io/github/albertzweistein2/lfmouse/Fusion.java)

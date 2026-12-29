@@ -1,0 +1,9 @@
+app/build/
+*.keystore
+*.jks
+password.txt
+*.apk
+*.csv
+images.bin
+__pycache__/
+.DS_Store
